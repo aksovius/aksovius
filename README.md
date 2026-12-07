@@ -6,7 +6,7 @@ I work with founders and clinical teams to set engineering priorities, make arch
 
 Based in Busan, South Korea. Open to technical leadership roles and co-founder partnerships in healthcare.
 
-[Website](https://www.alexanderkim.dev/) · [AKLabs](https://www.aklabs.dev/) · [CV](https://www.alexanderkim.dev/cv/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/aksovius/) · [Email](mailto:alexanderkim.web@gmail.com)
+[Website](https://www.alexanderkim.dev/) · [AKLabs](https://www.aklabs.dev/) · [CV](https://www.alexanderkim.dev/cv/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/aksovius/) · [Email](mailto:alexanderkim.post@gmail.com)
 
 ## Selected work
 
